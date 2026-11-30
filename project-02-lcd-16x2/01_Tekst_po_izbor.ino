@@ -9,7 +9,7 @@ void setup() {
   lcd.clear();
 
   lcd.setCursor(1, 0);
-  lcd.print("Zdravey, Svqt!");
+  lcd.print("Zdravey, Rosen!");
 
   lcd.setCursor(2, 1);
   lcd.print("Arduino 16x2");
