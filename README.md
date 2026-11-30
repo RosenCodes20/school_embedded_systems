@@ -89,13 +89,13 @@
 ### 4. Управление на LCD 16×2 (I2C) – Текст, потребителски символи и анимации
 - **Описание:** Управление на алфанумеричен дисплей LCD 16×2 чрез I2C интерфейс (адрес `0x20`). Проектът включва 7 отделни програми: изписване на статичен текст, местене по редове и логически сегменти, връщане и започване отначало в края на реда, софтуерно и хардуерно скролване, проектиране на потребителски символи (`CGRAM`), анимирана емотиконка с взаимодействие и 68-секундна сюжетна анимация („Мисия Аполон-16“) с динамично презареждане на паметта `CGRAM`.
 - **Изходен код:**
-  - [`01_Tekst_po_izbor.ino`](./project-04-lcd-16x2/01_Tekst_po_izbor.ino)
-  - [`02_Mestene_po_redove_i_segmenti.ino`](./project-04-lcd-16x2/02_Mestene_po_redove_i_segmenti.ino)
-  - [`03_Vrushtane_i_otnachalo.ino`](./project-04-lcd-16x2/03_Vrushtane_i_otnachalo.ino)
-  - [`04_Skrolvane_na_tekst.ino`](./project-04-lcd-16x2/04_Skrolvane_na_tekst.ino)
-  - [`05_Custom_Characters.ino`](./project-04-lcd-16x2/05_Custom_Characters.ino)
-  - [`06_Emotikonka_dvijenie_i_deystvie.ino`](./project-04-lcd-16x2/06_Emotikonka_dvijenie_i_deystvie.ino)
-  - [`07_Syujetna_animaciya_68s.ino`](./project-04-lcd-16x2/07_Syujetna_animaciya_68s.ino)
+  - [`01_Tekst_po_izbor.ino`](./project-02-lcd-16x2/01_Tekst_po_izbor.ino)
+  - [`02_Mestene_po_redove_i_segmenti.ino`](./project-02-lcd-16x2/02_Mestene_po_redove_i_segmenti.ino)
+  - [`03_Vrushtane_i_otnachalo.ino`](./project-02-lcd-16x2/03_Vrushtane_i_otnachalo.ino)
+  - [`04_Skrolvane_na_tekst.ino`](./project-02-lcd-16x2/04_Skrolvane_na_tekst.ino)
+  - [`05_Custom_Characters.ino`](./project-02-lcd-16x2/05_Custom_Characters.ino)
+  - [`06_Emotikonka_dvijenie_i_deystvie.ino`](./project-02-lcd-16x2/06_Emotikonka_dvijenie_i_deystvie.ino)
+  - [`07_Syujetna_animaciya_68s.ino`](./project-02-lcd-16x2/07_Syujetna_animaciya_68s.ino)
 - **Схема (Снимка):**  
   - !ВАЖНО! За да тръгне конкретния проект трябва LCD - то да бъде с type PCF8574-based също и лека промяна на пиновете както е на скрийншота
   ![Схема - LCD 16x2 I2C](./schematics/project-04.png)
