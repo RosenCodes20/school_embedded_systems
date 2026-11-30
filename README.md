@@ -97,4 +97,5 @@
   - [`06_Emotikonka_dvijenie_i_deystvie.ino`](./project-04-lcd-16x2/06_Emotikonka_dvijenie_i_deystvie.ino)
   - [`07_Syujetna_animaciya_68s.ino`](./project-04-lcd-16x2/07_Syujetna_animaciya_68s.ino)
 - **Схема (Снимка):**  
+  - !ВАЖНО! За да тръгне конкретния проект трябва LCD - то да бъде с type PCF8574-based също и лека промяна на пиновете както е на скрийншота
   ![Схема - LCD 16x2 I2C](./schematics/project-04.png)
